@@ -43,3 +43,14 @@ $draft-event-procurement-spec
 ```
 
 質問に回答すると、該当する条項を更新できます。
+
+## Claude Codeで使う
+
+このリポジトリをプロジェクトとして開くと、[Claude Code用のスキル](.claude/skills/draft-event-procurement-spec/SKILL.md)を利用できます。別のプロジェクトで使う場合は、`.claude/skills/draft-event-procurement-spec/` フォルダーを、参照資料を含めてそのプロジェクトの同じ場所にコピーしてください。
+
+```text
+/draft-event-procurement-spec
+キックオフメモをもとに、イベント運営業務委託仕様書の初稿を作ってください。
+```
+
+手元の全プロジェクトで使いたい場合は、スキルのフォルダーを `~/.claude/skills/` に配置します。これはローカルのみです。クラウド側では、プロジェクトのスキルを読み込むセッションを使ってください。[Claude Code公式のスキル配置ガイド](https://code.claude.com/docs/en/skills)
